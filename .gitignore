@@ -1,0 +1,7 @@
+dist/
+third_party/
+*.exe
+*.res
+*.o
+.vscode/
+.idea/
