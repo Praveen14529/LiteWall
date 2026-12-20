@@ -7,14 +7,11 @@
 ~65 KB · no runtime · no network code · MIT licensed</p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/LiteWall/actions/workflows/build.yml"><img src="https://github.com/YOUR_GITHUB_USERNAME/LiteWall/actions/workflows/build.yml/badge.svg" alt="build"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4" alt="Windows">
 </p>
 
-<!-- TODO: take a screenshot of the app + a short GIF of the desktop, save as docs/screenshot.png, then uncomment:
-<p align="center"><img src="docs/screenshot.png" width="420" alt="LiteWall window"></p>
--->
+<p align="center"><img src="assets/screenshot.png" width="420" alt="LiteWall app window"></p>
 
 ## Why LiteWall?
 
