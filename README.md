@@ -53,11 +53,13 @@ MP4 (H.264) is the safest format. WebM / MKV depend on the codecs installed in W
 
 ## Performance
 
-<!-- TODO: measure on your machine (Task Manager > Details > LiteWall.exe) and fill this in, or delete the section. -->
 | Video | CPU | RAM (working set) | GPU |
 |---|---|---|---|
-| _1080p H.264 30 fps_ | _TBD_ | _TBD_ | _TBD_ |
+| Active wallpaper (sample) | 0% | 25.5 MB | Not shown |
 
+<p align="center"><img src="assets/task-manager-usage.png" width="620" alt="Task Manager showing LiteWall at 0% CPU and 25.5 MB memory"></p>
+
+Sample captured while LiteWall was running; resource use varies with the video and system. GPU usage was not shown.
 Memory use is dominated by Windows' own media pipeline inside the process, not by LiteWall's code.
 
 ## Build from source
