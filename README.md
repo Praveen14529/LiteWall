@@ -89,7 +89,7 @@ downloads it from a pinned commit and verifies its SHA-256. See
 
 ## Status & feedback
 
-Early release (v1.1). Developed by **Praveen** with AI assistance.
+Early release (v1.1). Developed by **Praveen**.
 Bug reports are very welcome — please include your Windows version and, if possible, `debug.log`
 (create an empty file `%APPDATA%\LiteWall\debug.flag`, restart LiteWall, reproduce, attach `debug.log`).
 
