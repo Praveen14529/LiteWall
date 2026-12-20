@@ -11,7 +11,7 @@ BEGIN
       VALUE "FileDescription", "LiteWall - lightweight live wallpaper"
       VALUE "ProductName", "LiteWall"
       VALUE "FileVersion", "1.1.1.0"
-      VALUE "LegalCopyright", "MIT License"
+      VALUE "LegalCopyright", "Copyright (c) 2026 Praveen - MIT License"
     END
   END
   BLOCK "VarFileInfo"

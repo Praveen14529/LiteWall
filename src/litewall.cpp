@@ -687,7 +687,7 @@ static void paintUi(HWND h) {
 
     // header
     txt(m, L"LiteWall", SR(28, 16, 372, 54), fTitle, C_TEXT, DT_LEFT | DT_SINGLELINE | DT_VCENTER);
-    txt(m, L"Lightweight live wallpaper", SR(28, 54, 372, 74), fSub, C_MUTED, DT_LEFT | DT_SINGLELINE);
+    txt(m, L"Lightweight live wallpaper - developed by Praveen", SR(28, 54, 372, 74), fSub, C_MUTED, DT_LEFT | DT_SINGLELINE);
 
     // ---- video preview card (thumbnail of the selected video)
     Status st = computeStatus();
