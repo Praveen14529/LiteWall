@@ -30,12 +30,11 @@ window that sits behind your desktop icons. LiteWall itself just stays out of th
 
 ## Install
 
-Download from the [**Releases**](../../releases) page:
+Download the [**latest LiteWall.exe**](https://github.com/Praveen14529/LiteWall/releases/latest/download/LiteWall.exe) directly, or browse [all releases](../../releases):
 
 | File | What it is |
 |---|---|
 | `LiteWall.exe` | Portable installer/launcher. Run it once: it copies itself to `%LOCALAPPDATA%\LiteWall`, adds a Start Menu shortcut, an *Installed apps* entry and (optionally) starts with Windows. |
-| `LiteWall-x64.msix` | Unsigned MSIX used for the Microsoft Store submission. Not meant to be double-clicked; install LiteWall from the Store or use the exe. |
 | `*.sha256` | Checksums. Verify with `Get-FileHash .\LiteWall.exe -Algorithm SHA256`. |
 
 > **SmartScreen / antivirus note:** the exe is not code-signed (certificates cost money), so Windows may show
